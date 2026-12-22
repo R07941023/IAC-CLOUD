@@ -34,4 +34,5 @@ subdomain_map = {
   litellm = true
   mcp-context-forge=true
   neo4j=true
+  bloodhound=true
 }
